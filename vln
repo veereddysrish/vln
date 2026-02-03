@@ -1,0 +1,88 @@
+ < DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine Proposal</title>
+<style>
+body {
+margin: 0;
+height: 100vh; display: flex;
+justify-content: center; align-items: center; background: #ffee; font-family: Arial, sans-serif;
+}
+font-size: 70px;
+margin-bottom: 15px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 18px;
+}
+
+button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#yesButton {
+    background: #ff4d6d;
+    color: white;
+}
+
+#noButton {
+    background: #cccccc;
+    position: absolute;
+    transition: all 0.25s ease;
+}
+</style>
+</style>
+</head>
+<body>
+<div class="container">
+    <!-- TEDDY EMOJI -->
+    <div class="teddy">🧸</div>
+    <h2>Kya tum meri Valentine banogi?</h2>
+    <button id="yesButton" onclick="sayYes()">Yes</button>
+    <button id="noButton" onmouseover="moveButton()">No</button>
+</div>
+
+<script>
+function sayYes() {
+    alert("Yayyy! 💕 Tumne haan bol di 😘");
+}
+
+function moveButton() {
+    const noBtn = document.getElementById("noButton");
+    const container = document.querySelector(".container");
+
+    const maxX = container.clientWidth - noBtn.offsetWidth;
+    const maxY = container.clientHeight - noBtn.offsetHeight;
+
+    const x = Math.random() * maxX;
+    const y = Math.random() * maxY;
+onmouseover="moveButton()">No</button>
+</div> <script>
+function sayYes) {
+alert("Yayyy! 💕Tumne haan bol di 😘");
+}
+function moveButton() {
+const noBtn =
+document.getElementByld("noButton");
+const container =
+document.querySelector(".container");
+const maxX = container.clientWidth -
+noBtn.offsetWidth;
+const maxy = container.clientHeight -
+noBtn.offsetHeight;
+const x = Math.random()* maxX;
+const y = Math.random() * maxY;
+noBtn.style.left =x + "px";
+noBtn.style.top = y +"px";
+}
+</script>
+ </body> 
+</html>
